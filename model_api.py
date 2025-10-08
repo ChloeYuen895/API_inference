@@ -1,5 +1,5 @@
-# run with fastapi run model_api.py
-# http://localhost:8000/result/
+# run with fastapi run model_api.py --port 8080
+# http://localhost:8080/result/
 from fastapi import FastAPI, File
 from typing import Annotated
 from ultralytics import YOLO
